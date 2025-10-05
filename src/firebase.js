@@ -16,13 +16,13 @@
 // };
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAoWWUnR08_70JDbf-M1VsGhqFxlWNk0qQ",
-  authDomain: "metabusinessappeals.firebaseapp.com",
-  projectId: "metabusinessappeals",
-  storageBucket: "metabusinessappeals.appspot.com",
-  messagingSenderId: "179078020468",
-  appId: "1:179078020468:web:3febc3fda2b041b9390021",
-  measurementId: "G-617YKDSL1W"
+  apiKey: "AIzaSyAXrvAIa0HAlH6iMGxQvVLMicZTGTTF3lw",
+  authDomain: "fir-db28b.firebaseapp.com",
+  projectId: "fir-db28b",
+  storageBucket: "fir-db28b.firebasestorage.app",
+  messagingSenderId: "916113134517",
+  appId: "1:916113134517:web:5c6f53999c5cdae62f7ffc",
+  measurementId: "G-Y8MRPHEQG0"
 };
 
 // Initialize Firebase
